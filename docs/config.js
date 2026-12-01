@@ -90,9 +90,12 @@ const CONFIG = {
   },
 
   activities: [
-    { name: "Holiday Potluck — Covington-Harper ES", when: "December 17, 2026" },
+    { name: "Holiday Potluck — Covington-Harper ES (Santa hands out Pinewood Derby cars)", when: "December 17, 2026" },
+    { name: "Pinewood Derby Build Day — Josza Woodworks, Woodbridge (hosted by Troop 1369)", when: "January 9, 2027, 9 AM–noon" },
+    { name: "Pack 1125 Pinewood Derby Race — St. Francis of Assisi Catholic Church, Triangle", when: "January 30, 2027 (tentative)" },
+    { name: "District Pinewood Derby — Manassas Mall", when: "March 13, 2027" },
+    { name: "Council Pinewood Derby — place to be announced", when: "Late April or May 2027" },
     { name: "Spring Overnight Campout — Camp Snyder", when: "May 14–16, 2027" },
-    { name: "Pinewood Derby — carving sessions and race day", when: "Dates coming soon" },
   ],
 
   calendar: {
