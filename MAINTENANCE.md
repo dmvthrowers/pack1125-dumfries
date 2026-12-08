@@ -22,8 +22,8 @@ to take it over. The live site is https://dmvthrowers.club/pack1125-dumfries/
 
 ## Deploys
 
-- The **Build and deploy** workflow runs on every push to `main`, daily at
-  06:41 UTC, and on demand (Actions tab > "Run workflow"). It runs the
+- The **Build and deploy** workflow runs on every push to `main`, every 12 hours
+  (06:41 and 18:41 UTC), and on demand (Actions tab > "Run workflow"). It runs the
   `check-site` checks first (site rules, W3C HTML validation, real-browser
   checks at 360px and 1280px), then builds and deploys.
 - The browser check uses Playwright 1.56.1, which cannot install Chromium

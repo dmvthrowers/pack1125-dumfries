@@ -106,7 +106,7 @@ morning. It works even while the calendar is private.
 2. In this repository: **Settings → Secrets and variables → Actions → New repository secret**, named
    `CALENDAR_ICS_URL`, with that address. (Optional, on the **Variables** tab: `CALENDAR_TZ`, default
    `America/New_York`; `CALENDAR_SHOW_PLACES` = `true` to show each event's place.)
-3. **Actions → Build and deploy → Run workflow**. Calendar changes then show up within a day.
+3. **Actions → Build and deploy → Run workflow**. Calendar changes then show up within 12 hours.
 
 What is used: each event's title, date, time and place only (places stay off unless `CALENDAR_SHOW_PLACES` is
 `true`). A description stays on the calendar unless it starts with `Public:`, then the rest is shown, so a

@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "41 6 * * *" # every morning, so calendar changes reach the site within a day
+    - cron: "41 6,18 * * *" # every 12 hours, so calendar changes reach the site within 12 hours
   workflow_dispatch:     # "Run workflow" button on the Actions tab
 
 permissions:
