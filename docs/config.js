@@ -90,8 +90,7 @@ const CONFIG = {
   },
 
   activities: [
-    { name: "Holiday Potluck — Covington-Harper ES (Santa hands out Pinewood Derby cars)", when: "December 17, 2026" },
-    { name: "Pinewood Derby Build Day — Jozsa Wood Works, Woodbridge (hosted by Troop 1369; sign up for a time slot)", when: "January 9, 2027, 9 AM–noon" },
+    { name: "Pinewood Derby Build Day and Holiday Potluck (postponed from December 17) — Jozsa Wood Works, Woodbridge (hosted by Troop 1369; sign up for a time slot)", when: "January 9, 2027, 9 AM–noon" },
     { name: "Pack 1125 Pinewood Derby Race — place to be announced", when: "Date to be announced" },
     { name: "District Pinewood Derby — Manassas Mall", when: "March 13, 2027" },
     { name: "Council Pinewood Derby — place to be announced", when: "Late April or May 2027" },
