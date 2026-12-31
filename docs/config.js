@@ -90,6 +90,7 @@ const CONFIG = {
   },
 
   activities: [
+    { name: "Pack Meeting — Covington-Harper ES", when: "January 7, 2027, 6:30–7:30 PM" },
     { name: "Pinewood Derby Build Day and Holiday Potluck (postponed from December 17) — Jozsa Wood Works, Woodbridge (hosted by Troop 1369; sign up for a time slot)", when: "January 9, 2027, 9 AM–noon" },
     { name: "Pack 1125 Pinewood Derby Race — place to be announced", when: "Date to be announced" },
     { name: "District Pinewood Derby — Manassas Mall", when: "March 13, 2027" },
